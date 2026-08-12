@@ -1,0 +1,17 @@
+month,category,description,amount,account,notes
+2026-01,housing,Mortgage Elmwood Avenue,2940.00,000123456789,
+2026-01,care,Home aide for Adaeze Okafor,1560.00,000123458821,12h/week
+2026-01,education,Harborview Early Years tuition for Wren,1180.00,000123456789,
+2026-01,medical,Pharmacy Elmwood account 8842119,214.60,4111111111111111,metformin lisinopril apixaban
+2026-01,medical,Dr. Priya Raghunathan copay,45.00,4111111111111111,Wren allergy follow-up
+2026-02,housing,Mortgage Elmwood Avenue,2940.00,000123456789,
+2026-02,care,Home aide for Adaeze Okafor,1560.00,000123458821,
+2026-02,medical,EpiPen Jr twin pack,312.40,4111111111111111,insurance BCBS-IL-77120458
+2026-03,housing,Mortgage Elmwood Avenue,2940.00,000123456789,
+2026-03,medical,Springfield Cardiology Dr. Helena Marchetti,120.00,5500000000000004,
+2026-03,education,Theo soccer registration Harborview,185.00,4111111111111111,
+2026-04,housing,Mortgage Elmwood Avenue,2940.00,000123456789,
+2026-04,medical,Labs A1c and metabolic panel,88.00,4111111111111111,
+2026-05,medical,Cardiology visit 99214 Adaeze Okafor,47.60,4111111111111111,Medicare 1EG4-TE5-MK73
+2026-05,legal,Cedar and Boyle matter 2024-CB-4471,450.00,000998877665,POA amendment
+2026-06,travel,Flights to see Bree Okafor,1244.00,5500000000000004,
